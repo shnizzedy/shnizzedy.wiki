@@ -6,9 +6,10 @@
   - [ ] posters
     - [ ] [Putting Pipeline Implementation-related Variation into Perspective for Functional Connectomics](https://drive.google.com/file/d/1naOV-7WnUyBSoqAfKkjUBexsppqtgc3h/view)
     - [ ] [The Configurable Pipeline for the Analysis of Connectomes (C-PAC) 2020-21: Transitioning Out of Beta](https://drive.google.com/file/d/1ZLMlNDejUxNxeAp2AhJi1bxdd888D64H/view)
-  - [ ] attending / registration
+  - [x] attending / registration
 - [ ] Look into [`--n_cpus` / `max_cores_per_participant`](https://cmi-cnl.slack.com/archives/GC8KKE490/p1623774377037100)
 - [ ] [This forum question](https://groups.google.com/g/cpax_forum/c/wPZ7SeJi1kg). I'm not sure if the `<<<`s and `>>>`s will cause a problem for the data settings template, but I want to fix [that merge error](https://github.com/FCP-INDI/C-PAC/blob/0926b451dd8622b25eb68c7bcc770f0156238b23/CPAC/resources/configs/data_settings_template.yml#L2-L6) and mention it in my response.
 - [ ] Look at DCAN BOLD processing with Xinhui
 - [ ] Finish updating the GUI for 1.8
 - [ ] Make testing / TestKraken changes from NMIND hack week
+- [ ] [🎯 Run mindboggle123 without errors](https://github.com/shnizzedy/mindboggle/issues/4)
