@@ -1,5 +1,11 @@
 - [x] OHBM
-- [ ] ["I can't seem to run ACPC alignment? and this is with those fields populated"](https://cmi-cnl.slack.com/archives/GC8KKE490/p1624301948031900)
+- [ ] [C-PAC 1.8.1](https://github.com/FCP-INDI/C-PAC/issues?q=is%3Aopen+is%3Aissue+milestone%3A%221.8.1+Release%22)
+    - [ ] `/data3/cnl/cpac_testing`
+    - [ ] ["I can't seem to run ACPC alignment? and this is with those fields populated"](https://cmi-cnl.slack.com/archives/GC8KKE490/p1624301948031900)
+    - [ ] heatmaps
+    - [ ] automate CI chunks
+        - [ ] smoke tests (Circle CI)
+        - [ ] more modular
 - [ ] [fMRI PostFreeSurfer pipeline](https://docs.google.com/document/d/1CUVINSfiNEdAqk9hsCV4YjSXo4iBUo6CFXnEIOCKgQI/edit)
 - [ ] [🐛 Fix memory bugs](https://github.com/shnizzedy/C-PAC/issues/10)
   - [ ] [C-PAC v1.8.1.dev@2151079](https://github.com/FCP-INDI/cpac_run_logs/issues/18) (pipeline hanging in multiproc)
