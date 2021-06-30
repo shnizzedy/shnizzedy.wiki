@@ -1,5 +1,6 @@
-- [x] OHBM
 - [ ] [C-PAC 1.8.1](https://github.com/FCP-INDI/C-PAC/issues?q=is%3Aopen+is%3Aissue+milestone%3A%221.8.1+Release%22)
+    - [ ] Look into [`--n_cpus` / `max_cores_per_participant`](https://cmi-cnl.slack.com/archives/GC8KKE490/p1623774377037100)
+    - [ ] Finish updating the GUI for 1.8
     - [ ] ["I can't seem to run ACPC alignment? and this is with those fields populated"](https://cmi-cnl.slack.com/archives/GC8KKE490/p1624301948031900)
     - [ ] heatmaps
     - [ ] automate CI chunks
@@ -7,11 +8,9 @@
         - [ ] smoke tests (Circle CI)
         - [ ] more modular
 - [ ] [fMRI PostFreeSurfer pipeline](https://docs.google.com/document/d/1CUVINSfiNEdAqk9hsCV4YjSXo4iBUo6CFXnEIOCKgQI/edit)
+  - [ ] Look at DCAN BOLD processing with Xinhui
 - [ ] [🐛 Fix memory bugs](https://github.com/shnizzedy/C-PAC/issues/10)
   - [ ] [C-PAC v1.8.1.dev@2151079](https://github.com/FCP-INDI/cpac_run_logs/issues/18) (pipeline hanging in multiproc)
   - [ ] [🐛 "OSError: Duplicate node name"](https://github.com/shnizzedy/C-PAC/issues/10)
-- [ ] Look into [`--n_cpus` / `max_cores_per_participant`](https://cmi-cnl.slack.com/archives/GC8KKE490/p1623774377037100)
-- [ ] Look at DCAN BOLD processing with Xinhui
-- [ ] Finish updating the GUI for 1.8
 - [ ] Make testing / TestKraken changes from NMIND hack week
 - [ ] [🎯 Run mindboggle123 without errors](https://github.com/shnizzedy/mindboggle/issues/4)
