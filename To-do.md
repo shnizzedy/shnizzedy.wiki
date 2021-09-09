@@ -1,5 +1,6 @@
+
 - [ ] [C-PAC 1.8.1](https://github.com/FCP-INDI/C-PAC/issues?q=is%3Aopen+is%3Aissue+milestone%3A%221.8.1+Release%22)
-    - [x] MSM 
+    - [ ] docs / `literalinclude`s
     - [ ] Look into [`--n_cpus` / `max_cores_per_participant`](https://cmi-cnl.slack.com/archives/GC8KKE490/p1623774377037100)
     - [ ] Finish updating the GUI for 1.8
     - [ ] ["I can't seem to run ACPC alignment? and this is with those fields populated"](https://cmi-cnl.slack.com/archives/GC8KKE490/p1624301948031900)
