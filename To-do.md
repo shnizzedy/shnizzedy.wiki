@@ -10,6 +10,9 @@
         - [ ] smoke tests (Circle CI)
         - [ ] more modular
     - [ ] `resampled_T1w-template`
+- [ ] CUBIC
+  - [ ] run subject on our server
+  - [ ] run linearly
 - [ ] [fMRI PostFreeSurfer pipeline](https://docs.google.com/document/d/1CUVINSfiNEdAqk9hsCV4YjSXo4iBUo6CFXnEIOCKgQI/edit)
 - [ ] [🐛 Fix memory bugs](https://github.com/shnizzedy/C-PAC/issues/10)
   - [ ] [C-PAC v1.8.1.dev@2151079](https://github.com/FCP-INDI/cpac_run_logs/issues/18) (pipeline hanging in multiproc)
