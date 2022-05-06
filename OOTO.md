@@ -64,3 +64,6 @@ AFTER making a release with release notes in https://github.com/FCP-INDI/C-PAC, 
 ### Regression testing
 * [Locations of test runs](https://gist.github.com/shnizzedy/0bf643363a7cffef3144331201c2a03e#file-runs-tsv)
   * [AWS](https://445781017767.signin.aws.amazon.com/console)
+
+## Other
+[Here](https://docs.google.com/spreadsheets/d/1aDrVcDkmxt0Sdss2JYC31d7dBhyWaKNQuoe47uXocTk/edit#gid=1386834576)'s my general to-do list, just in case there's something I forgot to include here
