@@ -16,6 +16,9 @@ I opened a ticket on May 5 about the mysterious failing CI and [CC'd](https://cm
 ## 1.8.4
 ### RBC
 #### Distortion correction
-* [topup test](https://gist.github.com/shnizzedy/08f614a2e209ffa95cf6cda980a2e0ab#file-data_config-ymlL5-L10)
+* [topup test](https://gist.github.com/shnizzedy/08f614a2e209ffa95cf6cda980a2e0ab#file-data_config-ymlL5-L10) (waiting in queue on CUBIC)
+### Regression testing
+* [Locations of test runs](https://gist.github.com/shnizzedy/0bf643363a7cffef3144331201c2a03e#file-runs-tsv)
+  * [AWS](https://445781017767.signin.aws.amazon.com/console)
 ### [Open PRs in non-main repos](https://github.com/search?q=org%3AFCP-INDI+-repo%3AFCP-INDI%2FC-PAC+type%3Apr+draft%3Afalse+author%3Ashnizzedy+is%3Aopen+is%3Aunmerged+-base%3Adevelop)
 * [Slack poll](https://cmi-cnl.slack.com/archives/GC8KKE490/p1651859052661789)
