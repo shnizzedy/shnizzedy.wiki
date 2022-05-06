@@ -13,6 +13,50 @@ I opened a ticket on May 5 about the mysterious failing CI and [CC'd](https://cm
 > Thanks,
 > Jon
 
+### Manual release in case CI still isn't working by the time we release
+
+After merge to `main` and `git tag`
+
+#### Build and tag release images
+
+(All run in root of repo)
+
+##### main image
+
+```BASH
+docker build -t fcpindi/c-pac:release-v1.8.4 . Dockerfile
+docker tag fcpindi/c-pac:release-v1.8.4 fcpindi/c-pac:latest
+```
+
+##### variant images
+
+```BASH
+for VARIANT in lite ABCD-HCP fMRIPrep-LTS
+do
+  docker build -t fcpindi/c-pac:release-v1.8.4-${VARIANT} . variant-${VARIANT}.Dockerfile
+  docker tag fcpindi/c-pac:release-v1.8.4-${VARIANT} fcpindi/c-pac:latest-${VARIANT}
+done
+```
+
+##### push to Docker Hub
+
+```BASH
+docker login -u ${DOCKER_HUB_USERNAME} -p ${DOCKER_HUB_PUSH}
+for TAG in release-v1.8.4 latest
+do
+  docker push fcpindi/c-pac:${TAG}
+done
+for VARIANT in lite ABCD-HCP fMRIPrep-LTS
+do
+  for TAG in release-v1.8.4 latest
+  do
+    docker push fcpindi/c-pac:${TAG}-${VARIANT}
+done
+```
+
+#### Tag docs version
+AFTER making a release with release notes in https://github.com/FCP-INDI/C-PAC, in https://github.com/FCP-INDI/fcp-indi.github.io, create tag `v1.8.4-source` in branch `source`. If you make the tag locally, make sure you push it to GitHub
+
 ## 1.8.4
 ### RBC
 #### Distortion correction
@@ -20,5 +64,3 @@ I opened a ticket on May 5 about the mysterious failing CI and [CC'd](https://cm
 ### Regression testing
 * [Locations of test runs](https://gist.github.com/shnizzedy/0bf643363a7cffef3144331201c2a03e#file-runs-tsv)
   * [AWS](https://445781017767.signin.aws.amazon.com/console)
-### [Open PRs in non-main repos](https://github.com/search?q=org%3AFCP-INDI+-repo%3AFCP-INDI%2FC-PAC+type%3Apr+draft%3Afalse+author%3Ashnizzedy+is%3Aopen+is%3Aunmerged+-base%3Adevelop)
-* [Slack poll](https://cmi-cnl.slack.com/archives/GC8KKE490/p1651859052661789)
