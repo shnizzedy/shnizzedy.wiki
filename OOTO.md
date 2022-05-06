@@ -15,7 +15,7 @@ I opened a ticket on May 5 about the mysterious failing CI and [CC'd](https://cm
 
 ### Manual release in case CI still isn't working by the time we release
 
-After merge to `main` and `git tag`
+**AFTER** merge to `main` and `git tag`
 
 #### Build and tag release images
 
@@ -55,12 +55,13 @@ done
 ```
 
 #### Tag docs version
-AFTER making a release with release notes in https://github.com/FCP-INDI/C-PAC, in https://github.com/FCP-INDI/fcp-indi.github.io, create tag `v1.8.4-source` in branch `source`. If you make the tag locally, make sure you push it to GitHub
+**AFTER** making a release with release notes in https://github.com/FCP-INDI/C-PAC, in https://github.com/FCP-INDI/fcp-indi.github.io, give https://fcp-indi.github.io/docs/nightly/ a once-over to make sure nothings horribly amiss (it probably won't have the release notes for 1.8.4 yet, but that's cool for `nightly`, they'll show up on the next build, and they'll be there for the version tag and for `latest` after this step), create tag `v1.8.4-source` in branch `source`. If you make the tag locally, make sure you push it to GitHub. The CI should build and deploy the docs (~8 minutes)
 
 ## 1.8.4
 ### RBC
 #### Distortion correction
 * [topup test](https://gist.github.com/shnizzedy/08f614a2e209ffa95cf6cda980a2e0ab#file-data_config-ymlL5-L10) (waiting in queue on CUBIC)
+* running 4 subs in `/media/ebs/UPenn` on AWS. (I'm not super-confident either of the distortion correction methods are doing the right thing yet for these data)
 ### Regression testing
 * [Locations of test runs](https://gist.github.com/shnizzedy/0bf643363a7cffef3144331201c2a03e#file-runs-tsv)
   * [AWS](https://445781017767.signin.aws.amazon.com/console)
